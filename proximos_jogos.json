@@ -1,0 +1,29 @@
+[
+  {
+    "id": 101,
+    "dateTime": "2025-09-18T21:30:00-03:00",
+    "opponent": "Estudiantes",
+    "competition": "Conmebol Libertadores 2025",
+    "venue": "Maracanã",
+    "channel": "ESPN / Star+",
+    "packageName": "com.disney.starplus"
+  },
+  {
+    "id": 102,
+    "dateTime": "2025-09-21T17:30:00-03:00",
+    "opponent": "Vasco da Gama",
+    "competition": "Campeonato Brasileiro 2025",
+    "venue": "Maracanã",
+    "channel": "Globo / Premiere",
+    "packageName": "br.com.premiere.android"
+  },
+  {
+    "id": 103,
+    "dateTime": "2025-09-25T20:30:00-03:00",
+    "opponent": "Estudiantes",
+    "competition": "Copa Libertadores 2025",
+    "venue": "Buenos Aires",
+    "channel": "ESPN / Star+",
+    "packageName": "com.disney.starplus"
+  }
+]
